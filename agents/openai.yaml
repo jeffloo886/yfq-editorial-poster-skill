@@ -1,0 +1,4 @@
+interface:
+  display_name: "YFQ Editorial Poster Style"
+  short_description: "Generate model-text editorial campaign visuals"
+  default_prompt: "Use $yfq-editorial-poster to create a model-text poster in the approved YFQ editorial style."
